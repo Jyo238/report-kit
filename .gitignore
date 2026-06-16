@@ -1,0 +1,11 @@
+# build outputs / scratch
+example_report.html
+*.png
+*.pdf
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
+*.pyc
